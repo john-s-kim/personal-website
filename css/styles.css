@@ -64,6 +64,7 @@ section p:last-child { margin-bottom: 0; }
 .photo { margin: 32px 0 0; }
 .photo img { display: block; width: 100%; height: auto; border-radius: 4px; }
 .photo figcaption { margin-top: 10px; font: 400 13px/1.5 var(--mono); color: var(--faint); }
+.emerald { color: #50c878; }
 
 /* Dated lists: experience, projects, writing */
 .entries { list-style: none; margin: 0; padding: 0; }
