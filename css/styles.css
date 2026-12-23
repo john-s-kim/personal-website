@@ -61,6 +61,30 @@ section > h2 { margin: 0 0 28px; font: 500 13px/1 var(--mono); color: var(--fain
 section p { margin: 0 0 1em; max-width: 68ch; }
 section p:last-child { margin-bottom: 0; }
 
+.affiliation { white-space: nowrap; }
+.affiliation svg {
+    height: .9em;
+    width: auto;
+    vertical-align: -.1em;
+    fill: currentColor;
+}
+.georgia-tech { color: #d1bc79; }
+.georgia-tech svg { height: .72em; vertical-align: baseline; }
+.rl2 { color: #91b9f0; }
+/* Show only the RL² mark above the subtitle in the lab's GitHub avatar. */
+.rl2::before {
+    content: "";
+    display: inline-block;
+    width: 1.3em;
+    height: .85em;
+    margin-right: .25em;
+    vertical-align: -.06em;
+    background: currentColor;
+    mask: url("/images/rl2.png") top / 100% auto no-repeat;
+}
+.databricks { color: #ff8070; }
+.amazon { color: #ffb457; }
+
 .photo { margin: 32px 0 0; }
 .photo img { display: block; width: 100%; height: auto; border-radius: 4px; }
 .photo figcaption { margin-top: 10px; font: 400 13px/1.5 var(--mono); color: var(--faint); }
